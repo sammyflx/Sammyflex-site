@@ -1,0 +1,60 @@
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+    color: #333;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: #1a1a1a;
+    color: white;
+    padding: 50px 10px;
+}
+header h1 { font-size: 2.5em; margin: 0; }
+header p { font-size: 1.2em; margin: 10px 0; }
+header .btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+header .btn:hover { background: #0056b3; transform: scale(1.05); }
+
+/* SERVICES */
+#services { padding: 40px 20px; }
+.service-box {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.service-box:hover { transform: translateY(-5px); box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+.service-box h3 { margin-top: 0; color: #222; }
+.service-box p { color: #555; }
+
+/* CONTACT */
+#contact { padding: 40px 20px; }
+#contact .btn { padding: 12px 25px; margin: 10px; border-radius: 6px; background: #28a745; }
+#contact .btn:hover { background: #1e7e34; }
+
+/* FOOTER */
+footer { background: #1a1a1a; color: white; padding: 15px; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header h1 { font-size: 2em; }
+    header p { font-size: 1em; }
+    .service-box { padding: 20px; }
+    #contact .btn { padding: 10px 20px; }
+}
